@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Swing](https://img.shields.io/badge/Swing-007396?style=for-the-badge&logo=java&logoColor=white)
 
-A collection of Java programs I've written, ranging from console applications to a GUI game.
+A collection of Java programs I've written (but not all), ranging from console applications to a GUI game.
 
 ---
 
@@ -57,8 +57,3 @@ A graphical game built with **Java Swing**. You are a player trapped in a dark g
 - Press `Space` to restart after game over
 
 **Concepts used:** Inheritance, abstract classes, polymorphism, composition, Swing GUI, `KeyListener`, OOP design patterns
-
----
-
-### Practice
-Miscellaneous practice files written while learning Java.
